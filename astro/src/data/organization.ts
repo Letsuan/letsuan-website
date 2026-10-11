@@ -76,6 +76,7 @@ const organizationNode = (description: string, t: Copy = copyEn) => ({
   image: 'https://letsuan.com/assets/logo.png',
   description,
   foundingDate: '2014',
+  taxID: '24690413',
   telephone: '+886-4-2321-5956',
   email: 'info@letsuan.com',
   priceRange: '$$$$',
