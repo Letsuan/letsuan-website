@@ -47,6 +47,9 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     const panClass = i === 2 ? 'ltsuan-hero3-reveal' : i === 0 ? 'ltsuan-hero1-reveal' : 'ltsuan-slow-parallax';
     const personZoomClass = i === 1 ? 'ltsuan-person-grow-glow' : '';
     const personBoxClass = i === 2 ? 'ltsuan-hero-person-worker ltsuan-hero3-person-flyin' : '';
+    const personSrcset = slide.personImg ? responsiveSrcset(slide.personImg, 'avif', slide.personWidth!, slide.personTiers) : undefined;
+    // The tint mask loads at first paint, so it uses the smallest tier (the 1x candidate of the <img>) to share one cached file instead of fetching the full cutout
+    const personMaskUrl = slide.personImg && slide.personTiers ? avifPath(slide.personImg).replace('.avif', `-${slide.personTiers[0]}w.avif`) : slide.personImg && avifPath(slide.personImg);
     return (
       <div class="ltsuan-hero-layer" data-idx={i} style={`z-index:${isActive ? 2 : 1};transform:translateY(${isActive ? 0 : -100}%)`}>
         <div class="ltsuan-hero-bg-wrap">
@@ -101,12 +104,11 @@ const speedStreaks = Array.from({ length: 14 }, () => {
         {slide.personImg && (
           <div class:list={['ltsuan-hero-person-box', personBoxClass]}>
             <picture style="display:block;width:100%;height:100%">
-              <source type="image/avif" srcset={i === 0 ? avifPath(slide.personImg) : undefined} data-srcset={i === 0 ? undefined : avifPath(slide.personImg)} />
+              <source type="image/avif" srcset={i === 0 ? personSrcset : undefined} data-srcset={i === 0 ? undefined : personSrcset} sizes={slide.personSizes} />
               <img
                 class:list={['ltsuan-hero-person-img', personZoomClass]}
                 alt={slide.personAlt}
                 src={i === 0 ? slide.personImg : undefined}
-                data-src={i === 0 ? undefined : avifPath(slide.personImg)}
                 width={slide.personWidth}
                 height={slide.personHeight}
                 loading={i === 0 ? 'lazy' : undefined}
@@ -114,7 +116,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
                 style={i === 1 ? 'object-fit:contain;object-position:center bottom;filter:brightness(.78) contrast(1.35) saturate(1.05)' : 'object-fit:contain;object-position:center 100%'}
               />
             </picture>
-            {i === 1 && <div class="ltsuan-hero-person-tint" style={`mask-image:url(${avifPath(slide.personImg)});-webkit-mask-image:url(${avifPath(slide.personImg)})`}></div>}
+            {i === 1 && <div class="ltsuan-hero-person-tint" style={`mask-image:url(${personMaskUrl});-webkit-mask-image:url(${personMaskUrl})`}></div>}
           </div>
         )}
 
@@ -348,7 +350,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     position: relative;
   }
   .ltsuan-hero-title {
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     line-height: 0.88;
     letter-spacing: -0.02em;
     margin: 0;
@@ -387,7 +389,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     padding-bottom: 0.2em;
   }
   .ltsuan-hero-subtitle {
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: clamp(30px, 2.4vw, 40px);
     font-weight: 300;
     letter-spacing: -0.01em;
@@ -406,7 +408,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     transform: translateY(0%);
   }
   .ltsuan-hero-tagline {
-    font-family: 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: clamp(13px, 1vw, 15px);
     font-weight: 400;
     letter-spacing: 0.04em;
@@ -467,7 +469,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     border: 1px solid rgba(244, 239, 232, 0.25);
     background: rgba(244, 239, 232, 0.06);
     backdrop-filter: blur(6px);
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: 11px;
     letter-spacing: 0.18em;
     color: var(--ltsuan-text);
@@ -658,7 +660,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: 8px;
     letter-spacing: 0.03em;
     transition: all 0.4s ease;
@@ -692,7 +694,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
   .ltsuan-hero-counter {
     writing-mode: vertical-rl;
     transform: rotate(180deg);
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: 10px;
     letter-spacing: 0.25em;
     opacity: 0.2;
@@ -749,7 +751,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     animation: ltsuanBeam 1.6s ease-in-out infinite;
   }
   .ltsuan-hero-scroll-label {
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: 10px;
     letter-spacing: 0.2em;
     opacity: 0.5;
@@ -798,7 +800,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     left: 19px;
   }
   .ltsuan-hero-auto-label {
-    font-family: 'Oswald', 'Oswald Fallback', 'Noto Sans TC', 'Noto Sans TC Fallback', sans-serif;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: 9px;
     letter-spacing: 0.2em;
     opacity: 0.4;
@@ -1061,10 +1063,6 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     layer.querySelectorAll<HTMLSourceElement>('source[data-srcset]').forEach((s) => {
       s.srcset = s.dataset.srcset!;
       s.removeAttribute('data-srcset');
-    });
-    layer.querySelectorAll<HTMLImageElement>('img[data-src]').forEach((img) => {
-      img.src = img.dataset.src!;
-      img.removeAttribute('data-src');
     });
   }
 

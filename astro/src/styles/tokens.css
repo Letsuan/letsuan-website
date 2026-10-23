@@ -18,7 +18,7 @@ body {
   margin: 0;
   background: var(--ltsuan-bg);
   color: var(--ltsuan-text);
-  font-family: 'Oswald', 'Noto Sans TC', sans-serif;
+  font-family: 'Oswald Variable', 'Noto Sans TC Variable', sans-serif;
 }
 a {
   color: var(--ltsuan-accent);

@@ -1,11 +1,17 @@
 ---
 import '../styles/tokens.css';
+import '@fontsource-variable/oswald/wght.css';
+import '@fontsource-variable/noto-sans-tc/wght.css';
 
 interface Props {
   title: string;
   description: string;
   canonical: string;
   ogImage: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
+  ogImageAlt?: string;
+  ogLocaleAlternate?: string;
   jsonLd: object | object[];
   lang?: string;
   robots?: string;
@@ -13,7 +19,7 @@ interface Props {
   preloadImage?: { href: string; imagesrcset?: string; imagesizes?: string; type?: string };
 }
 
-const { title, description, canonical, ogImage, jsonLd, lang = 'en', robots = 'index, follow', alternateHrefs = [], preloadImage } = Astro.props;
+const { title, description, canonical, ogImage, ogImageWidth, ogImageHeight, ogImageAlt, ogLocaleAlternate, jsonLd, lang = 'en', robots = 'index, follow', alternateHrefs = [], preloadImage } = Astro.props;
 const jsonLdBlocks = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
 const ogLocale = lang === 'zh-TW' ? 'zh_TW' : 'en_US';
 ---
@@ -28,13 +34,9 @@ const ogLocale = lang === 'zh-TW' ? 'zh_TW' : 'en_US';
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta name="msvalidate.01" content="30099A61BBC467EA2091073955CB8C5E" />
 <meta name="p:domain_verify" content="17275a29eb00bffa436bf31cfe607e33" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 {preloadImage && (
   <link rel="preload" as="image" href={preloadImage.href} imagesrcset={preloadImage.imagesrcset} imagesizes={preloadImage.imagesizes} type={preloadImage.type} fetchpriority="high" />
 )}
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-<noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet" /></noscript>
 <style>
   @font-face { font-family: 'Oswald Fallback'; src: local('Arial'); ascent-override: 123%; descent-override: 31%; line-gap-override: 0%; size-adjust: 81%; }
   @font-face { font-family: 'Noto Sans TC Fallback'; src: local('Microsoft JhengHei'), local('PingFang TC'), local('Heiti TC'); ascent-override: 108%; descent-override: 30%; line-gap-override: 0%; size-adjust: 100%; }
@@ -42,7 +44,7 @@ const ogLocale = lang === 'zh-TW' ? 'zh_TW' : 'en_US';
 <style is:global>
   :focus-visible { outline: 2px solid #8CC81E; outline-offset: 3px; }
   #hero:focus { outline: none; }
-  .skip-link { position: absolute; left: 16px; top: -100px; z-index: 1000; padding: 10px 16px; background: #8CC81E; color: #0A0A0A; font-family: 'Oswald', 'Oswald Fallback', sans-serif; text-decoration: none; }
+  .skip-link { position: absolute; left: 16px; top: -100px; z-index: 1000; padding: 10px 16px; background: #8CC81E; color: #0A0A0A; font-family: 'Oswald Variable', 'Oswald Fallback', sans-serif; text-decoration: none; }
   .skip-link:focus { top: 16px; }
 </style>
 <title>{title}</title>
@@ -57,8 +59,12 @@ const ogLocale = lang === 'zh-TW' ? 'zh_TW' : 'en_US';
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={ogImage} />
+{ogImageWidth && <meta property="og:image:width" content={String(ogImageWidth)} />}
+{ogImageHeight && <meta property="og:image:height" content={String(ogImageHeight)} />}
+{ogImageAlt && <meta property="og:image:alt" content={ogImageAlt} />}
 <meta property="og:site_name" content="Letsuan Design" />
 <meta property="og:locale" content={ogLocale} />
+{ogLocaleAlternate && <meta property="og:locale:alternate" content={ogLocaleAlternate} />}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />

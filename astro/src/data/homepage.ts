@@ -16,6 +16,8 @@ export interface Slide {
   personAlt?: string;
   personWidth?: number;
   personHeight?: number;
+  personTiers?: number[];
+  personSizes?: string;
   titleLineHeight?: number;
   subtitleLineHeight?: number;
   titleFontScale?: number;
@@ -104,6 +106,8 @@ export const slides: Slide[] = [
     personAlt: 'Woman in an iridescent holographic ruffled gown, side profile looking upward, cut out',
     personWidth: 696,
     personHeight: 1133,
+    personTiers: [348],
+    personSizes: '(min-width: 901px) 20vw, 60vw',
   },
   {
     num: '03',
@@ -125,6 +129,8 @@ export const slides: Slide[] = [
     personAlt: 'Construction worker in white hard hat and safety glasses, side profile portrait, cut out',
     personWidth: 3840,
     personHeight: 2477,
+    personTiers: [800, 1200, 1920],
+    personSizes: '(min-width: 901px) 75vw, 100vw',
   },
 ];
 
