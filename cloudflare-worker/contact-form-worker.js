@@ -31,6 +31,9 @@ async function verifyTurnstile(token, secretKey, ip) {
       body,
     });
     const data = await res.json();
+    if (data.success !== true) {
+      console.warn('turnstile rejected', JSON.stringify(data['error-codes'] || []));
+    }
     return data.success === true;
   } catch {
     return false;
