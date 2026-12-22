@@ -297,6 +297,7 @@ const email = 'info@letsuan.com';
   @media (max-width: 860px) {
     #contact-body {
       flex-direction: column;
+      flex-wrap: nowrap;
     }
   }
   .ltsuan-contact-col {
@@ -360,7 +361,7 @@ const email = 'info@letsuan.com';
   }
   .ltsuan-form-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
   }
   .ltsuan-field {
