@@ -48,22 +48,29 @@ const faqJsonLd = {
     <a class="skip-link" href="#hero">跳至主要內容</a>
     <Nav active="home" enHref="/" />
 
-    <Hero slides={heroSlides} autoAdvanceMs={9000} />
+    <Hero slides={heroSlides} autoAdvanceMs={9000} labels={{
+      counterPrefix: '',
+      scroll: '向下捲動',
+      auto: '自動播放',
+      on: '開',
+      off: '關',
+      goToSlide: '前往投影片：',
+      toggleAuto: '切換自動播放',
+    }} />
 
     <section id="about">
       <div class="ltsuan-about-inner">
-        <div class="ltsuan-about-eyebrow">我們的理念</div>
         <p class="ltsuan-about-headline">設計空間的團隊，同時也是打造空間的團隊。</p>
         <p class="ltsuan-about-copy">從第一張草圖到最終安裝，單一窗口全程負責，從設計到完工維持同一個標準。</p>
         <p class="ltsuan-about-copy ltsuan-about-copy-extra">麗荃室內裝修是位於台灣的設計與工程整合公司，專注博物館展覽設計、沉浸式體驗與室內工程建造。自 2010 年起執業，於臺中與台北設有作業所，由同一團隊負責從策展概念、空間設計，到製作與現場安裝的完整專案流程。截至目前，已完成 42 件以上專案，累計交付面積超過 17,000 平方公尺，服務對象涵蓋國家級博物館、政府機關，以及 Ørsted、TSMC、HTC VIVE Arts 與東映動畫、FedEx 等國際品牌。</p>
       </div>
     </section>
 
-    <ServicesGrid services={services} title="我們的服務" viewAllLabel="查看完整流程 →" />
-    <PortfolioPreview featuredProjects={featuredProjects} title="精選作品" viewAllLabel="查看完整作品集 →" />
+    <ServicesGrid services={services} title="我們的服務" viewAllLabel="查看完整流程" twoThree />
+    <PortfolioPreview featuredProjects={featuredProjects} title="精選作品" viewAllLabel="查看完整作品集" twoThree />
 
     <section id="faq">
-      <h2 class="ltsuan-faq-title">Frequently Asked Questions</h2>
+      <h2 class="ltsuan-faq-title">常見問題</h2>
       <div class="ltsuan-faq-list">
         {faqs.map((f) => (
           <div class="ltsuan-faq-item">
@@ -76,7 +83,7 @@ const faqJsonLd = {
 
     <section id="contact">
       <div class="ltsuan-cta">
-        <div class="ltsuan-cta-pill"><span class="ltsuan-cta-dot"></span>NEW PROJECTS FOR 2026 — OPEN</div>
+        <div class="ltsuan-cta-pill"><span class="ltsuan-cta-dot"></span>新專案洽詢中</div>
         <h2 class="ltsuan-cta-h2">來聊聊您的<br />下一個想法</h2>
         <p class="ltsuan-cta-copy">無論展覽形式為何，我們的思考起點不變：如何引導觀眾走入敘事，並讓體驗成為被帶走的記憶</p>
         <div class="ltsuan-cta-actions">
@@ -131,13 +138,6 @@ const faqJsonLd = {
   }
   .ltsuan-about-inner {
     max-width: 920px;
-  }
-  .ltsuan-about-eyebrow {
-    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
-    font-size: 12px;
-    letter-spacing: 0.2em;
-    color: var(--ltsuan-accent);
-    margin-bottom: 24px;
   }
   .ltsuan-about-headline {
     text-align: left;
@@ -219,9 +219,9 @@ const faqJsonLd = {
     border: 1px solid rgba(244, 239, 232, 0.06);
     padding: 4px 12px;
     font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
-    font-size: 10px;
-    letter-spacing: 0.16em;
-    color: rgba(244, 239, 232, 0.4);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: rgba(244, 239, 232, 0.7);
   }
   .ltsuan-cta-dot {
     width: 4px;

@@ -7,8 +7,13 @@ interface Props {
   featuredProjects?: FeaturedProject[];
   title?: string;
   viewAllLabel?: string;
+  /** Lay five cards out as 2 + 3 on laptops instead of auto-fit */
+  twoThree?: boolean;
 }
-const { featuredProjects = defaultFeaturedProjects, title = 'Selected Work', viewAllLabel = 'View full portfolio →' } = Astro.props;
+const { featuredProjects = defaultFeaturedProjects, title = 'Selected Work', viewAllLabel = 'View full portfolio →', twoThree = false } = Astro.props;
+const imgSizes = twoThree
+  ? '(max-width: 640px) 90vw, (max-width: 900px) 88vw, (max-width: 1699px) 45vw, 400px'
+  : '(max-width: 640px) 90vw, 400px';
 ---
 
 <section id="portfolio">
@@ -16,12 +21,12 @@ const { featuredProjects = defaultFeaturedProjects, title = 'Selected Work', vie
     <h2 class="ltsuan-section-title">{title}</h2>
     <a href="./portfolio" class="ltsuan-section-link">{viewAllLabel}</a>
   </div>
-  <div class="ltsuan-portfolio-grid">
+  <div class:list={['ltsuan-portfolio-grid', { 'is-two-three': twoThree }]}>
     {featuredProjects.map((p) => (
       <a href={p.href} class="ltsuan-portfolio-card">
         <div class="ltsuan-portfolio-image-wrap">
           <picture>
-            <source type="image/avif" srcset={responsiveSrcset(p.realImg, 'avif', p.imgWidth, [600])} sizes="(max-width: 640px) 90vw, 400px" />
+            <source type="image/avif" srcset={responsiveSrcset(p.realImg, 'avif', p.imgWidth, [600])} sizes={imgSizes} />
             <img
               class="ltsuan-portfolio-image"
               alt={p.alt}
@@ -112,5 +117,33 @@ const { featuredProjects = defaultFeaturedProjects, title = 'Selected Work', vie
     font-size: 14px;
     color: rgba(244, 239, 232, 0.55);
     margin: 8px 0 0;
+  }
+  /* Five cards: 2 + 3 on laptops, so the last one never sits alone; one row of five on wide screens */
+  @media (min-width: 641px) and (max-width: 900px) {
+    .ltsuan-portfolio-grid.is-two-three {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .is-two-three .ltsuan-portfolio-card:first-child {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (min-width: 901px) and (max-width: 1699px) {
+    .ltsuan-portfolio-grid.is-two-three {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    .is-two-three .ltsuan-portfolio-card {
+      grid-column: span 2;
+    }
+    .is-two-three .ltsuan-portfolio-card:nth-child(-n + 2) {
+      grid-column: span 3;
+    }
+    .is-two-three .ltsuan-portfolio-card:nth-child(-n + 2) .ltsuan-portfolio-image-wrap {
+      height: 440px;
+    }
+  }
+  @media (min-width: 1700px) {
+    .ltsuan-portfolio-grid.is-two-three {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
   }
 </style>

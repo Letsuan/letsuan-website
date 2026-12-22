@@ -61,7 +61,7 @@ export const heroSlides = [
     subtitleLine1: '從設計到完工，維持同一個標準',
     subtitleLine2: '',
     ctaMarginTop: '-6px',
-    ctaLabel: 'HOW WE WORK',
+    ctaLabel: '我們的做法',
     href: './what-we-do',
     realImg: '/images/letsuan-hero-slide3-fossil-hall-bg-letsuan-design.jpg',
     bgWidth: 4944,

@@ -174,12 +174,15 @@ const { active, enHref = '/' } = Astro.props;
     z-index: 999;
     background: rgba(10, 10, 10, 0.97);
     backdrop-filter: blur(12px);
-    transition: opacity 0.5s ease;
+    transition: opacity 0.5s ease, visibility 0s linear 0.5s;
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
   }
   .ltsuan-menu-overlay.is-open {
+    transition: opacity 0.5s ease, visibility 0s;
     opacity: 1;
+    visibility: visible;
     pointer-events: auto;
   }
   .ltsuan-menu-overlay-inner {

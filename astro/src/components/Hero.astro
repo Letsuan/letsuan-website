@@ -5,8 +5,29 @@ import type { Slide } from '../data/homepage';
 interface Props {
   slides?: Slide[];
   autoAdvanceMs?: number;
+  labels?: {
+    counterPrefix: string;
+    scroll: string;
+    auto: string;
+    on: string;
+    off: string;
+    goToSlide: string;
+    toggleAuto: string;
+  };
 }
-const { slides = defaultSlides, autoAdvanceMs = 9000 } = Astro.props;
+const {
+  slides = defaultSlides,
+  autoAdvanceMs = 9000,
+  labels = {
+    counterPrefix: 'SCROLL — ',
+    scroll: 'SCROLL TO EXPLORE',
+    auto: 'AUTO',
+    on: 'ON',
+    off: 'OFF',
+    goToSlide: 'Go to slide:',
+    toggleAuto: 'Toggle automatic slide rotation',
+  },
+} = Astro.props;
 
 const beamTwinkles = [
   { style: 'left:8%;transform:rotate(3deg);--beam-duration:3.4s;--beam-delay:0s' },
@@ -39,7 +60,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
 });
 ---
 
-<section id="hero" tabindex="-1" data-auto-ms={autoAdvanceMs}>
+<section id="hero" tabindex="-1" data-auto-ms={autoAdvanceMs} data-counter-prefix={labels.counterPrefix} data-auto-on={labels.on} data-auto-off={labels.off}>
   {slides.map((slide, i) => {
     const isActive = i === 0;
     const TitleTag = isActive ? 'h1' : 'div';
@@ -190,7 +211,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
         <button
           class="ltsuan-dot-btn"
           data-idx={i}
-          aria-label={`Go to slide: ${slide.titleLine1} ${slide.titleLine2}`}
+          aria-label={`${labels.goToSlide} ${slide.titleLine1} ${slide.titleLine2}`}
         >
           <div class:list={['ltsuan-dot-num', { 'is-active': i === 0 }]}>{String(i + 1).padStart(2, '0')}</div>
           <div class:list={['ltsuan-dot-ping', { 'is-active': i === 0 }]}></div>
@@ -198,7 +219,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
       ))}
     </div>
     <div class="ltsuan-hero-rail-tail"></div>
-    <div id="ltsuan-counter-label" class="ltsuan-hero-counter">{`SCROLL — 01 / ${String(slides.length).padStart(2, '0')}`}</div>
+    <div id="ltsuan-counter-label" class="ltsuan-hero-counter">{`${labels.counterPrefix}01 / ${String(slides.length).padStart(2, '0')}`}</div>
   </div>
 
   <div class="ltsuan-hero-bottom-row">
@@ -209,16 +230,16 @@ const speedStreaks = Array.from({ length: 14 }, () => {
             <div class="ltsuan-beam"></div>
           </div>
         </div>
-        <p class="ltsuan-hero-scroll-label">SCROLL TO EXPLORE</p>
+        <p class="ltsuan-hero-scroll-label">{labels.scroll}</p>
       </div>
     </div>
     <div class="ltsuan-hero-auto-group">
-      <button id="ltsuan-auto-toggle" class="ltsuan-auto-toggle" aria-label="Toggle automatic slide rotation" aria-pressed="true">
+      <button id="ltsuan-auto-toggle" class="ltsuan-auto-toggle" aria-label={labels.toggleAuto} aria-pressed="true">
         <span class="ltsuan-auto-track is-on">
           <span id="ltsuan-auto-knob" class="ltsuan-auto-knob is-on"></span>
         </span>
       </button>
-      <span class="ltsuan-hero-auto-label">AUTO <span id="ltsuan-auto-label">ON</span></span>
+      <span class="ltsuan-hero-auto-label">{labels.auto} <span id="ltsuan-auto-label">{labels.on}</span></span>
     </div>
   </div>
 </section>
@@ -805,6 +826,14 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     letter-spacing: 0.2em;
     opacity: 0.4;
   }
+  /* Same type setting as the 選單 button in the nav */
+  .ltsuan-hero-scroll-label:lang(zh-TW),
+  .ltsuan-hero-auto-label:lang(zh-TW) {
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    opacity: 1;
+  }
 
   @keyframes ltsuanPing {
     0% {
@@ -1046,7 +1075,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
 
   function updateRail() {
     railProgress.style.transform = `scaleY(${((active + 1) / total).toFixed(3)})`;
-    counterLabel.textContent = `SCROLL — ${String(active + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+    counterLabel.textContent = `${hero.dataset.counterPrefix}${String(active + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
   }
 
   const autoAdvanceMs = Number(hero.dataset.autoMs) || 9000;
@@ -1119,7 +1148,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     auto = !auto;
     autoTrack.classList.toggle('is-on', auto);
     autoKnob.classList.toggle('is-on', auto);
-    autoLabelEl.textContent = auto ? 'ON' : 'OFF';
+    autoLabelEl.textContent = auto ? hero.dataset.autoOn! : hero.dataset.autoOff!;
     maybeStartAuto();
   });
 
