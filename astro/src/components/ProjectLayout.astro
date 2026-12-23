@@ -648,6 +648,15 @@ const preloadImage = images[0]
     line-height: 1.7;
     text-align: left;
   }
+  /* Justify only where the column is wide enough; phones stay left-aligned. */
+  @media (min-width: 641px) {
+    :global(html[lang="en"]) .ltsuan-detail-body :global(p) {
+      text-align: justify;
+      hyphens: auto;
+      hyphenate-limit-chars: 9 4 4;
+      text-wrap: pretty;
+    }
+  }
   :global(html[lang="en"]) .ltsuan-detail-body:not(.ltsuan-case) :global(h2),
   :global(html[lang="en"]) .ltsuan-detail-body :global(h3) {
     font-size: 18px;
