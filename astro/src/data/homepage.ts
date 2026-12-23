@@ -164,7 +164,7 @@ export const navMenuItems = [
 export const navFeaturedItems = [
   { num: '01', title: 'Seeing Is Believing?', meta: 'Masters of Marine Illusion: Mimicry & Camouflage', href: '/project-marine-illusion' },
   { num: '02', title: 'Beyond Just an Exhibition—You Are Part of the Art!', meta: 'Step Into a Breathing Magical Universe of Light and Shadows', href: '/project-beyond-just-an-exhibition' },
-  { num: '03', title: 'Eternal Notre-Dame', meta: 'International Debut of the VR Immersive Exhibition in Taiwan', href: '/project-notre-dame' },
+  { num: '03', title: 'Eternal Notre-Dame', meta: 'Taiwan Debut of the VR Immersive Exhibition', href: '/project-notre-dame' },
   { num: '04', title: 'Cat Art Museum', meta: 'A Super-Healing World by Shu Yamamoto', href: '/project-cat-art' },
   { num: '05', title: 'Incident in Conan Exhibit', meta: 'Congratulatory Exhibit “Conan Exhibit”', href: '/project-serialization-anniversary' },
   { num: '06', title: 'Experience the Yokai World', meta: '100 Stories of Yokai Exhibition', href: '/project-yokai-world' },

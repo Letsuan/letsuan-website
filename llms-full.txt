@@ -13,7 +13,7 @@
 - Delivery model: Design-build — the same team carries projects from concept through fabrication and on-site installation
 - Projects delivered: 42+
 - Space completed: 17,000+ m²
-- Primary clients: National Museum of Natural Science, National Museum of History, National Taiwan Museum of Fine Arts, Ministry of Culture, R.O.C. Air Force Academy, Ørsted, TSMC, HTC VIVE Arts, Toei Animation, Shogakukan, Mizuki Production
+- Primary clients: National Museum of Natural Science, National Museum of History, National Taiwan Museum of Fine Arts, Ministry of Culture, R.O.C. Air Force Academy, Ørsted, TSMC, HTC VIVE Arts, Toei Company, Shogakukan, Mizuki Production
 
 ## Core Technical Competencies & Specializations
 - **Zero-Penetration & Heritage Building Construction**: Free-standing structural frameworks, tensioned mounting, and counterweight systems that comply with strict non-drilling preservation rules (Huashan 1914, Songshan Cultural Park, Pier-2, National Museum of History, Chiang Kai-shek Memorial Hall).
@@ -72,7 +72,7 @@ Five exhibit units guide visitors from environmental context to individual anima
 
 ---
 
-## Eternal Notre-Dame — International Debut of the VR Immersive Exhibition in Taiwan
+## Eternal Notre-Dame — Taiwan Debut of the VR Immersive Exhibition
 
 **Source:** https://letsuan.com/project-notre-dame
 **Chinese version:** https://letsuan.com/zh-TW/project-notre-dame  
@@ -386,7 +386,7 @@ Full design-build for a major international fossil exhibition, including a self-
 
 **Source:** https://letsuan.com/project-tokyo-ghost-hospital
 **Chinese version:** https://letsuan.com/zh-TW/project-tokyo-ghost-hospital  
-**Client:** Toei Animation  
+**Client:** Toei Company  
 **Location:** National Taiwan Science Education Center, Taipei  
 **Year:** 2015  
 **Area:** 1,200+ ㎡  
