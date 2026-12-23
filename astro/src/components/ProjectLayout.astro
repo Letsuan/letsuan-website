@@ -643,23 +643,31 @@ const preloadImage = images[0]
   :global(html[lang="en"]) .ltsuan-detail-body :global(p),
   :global(html[lang="en"]) .ltsuan-detail-body :global(li) {
     font-family: 'Source Sans 3 Variable', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
     text-align: left;
   }
-  /* Justify only where the column is wide enough; phones stay left-aligned. */
+  :global(html[lang="en"]) .ltsuan-detail-body:not(.ltsuan-case) :global(h2),
+  :global(html[lang="en"]) .ltsuan-detail-body :global(h3) {
+    font-size: 18px;
+  }
+  /* Wider columns: smaller text, justified. Phones stay left-aligned. */
   @media (min-width: 641px) {
+    :global(html[lang="en"]) .ltsuan-detail-body :global(p),
+    :global(html[lang="en"]) .ltsuan-detail-body :global(li) {
+      font-size: 15px;
+    }
     :global(html[lang="en"]) .ltsuan-detail-body :global(p) {
       text-align: justify;
       hyphens: auto;
       hyphenate-limit-chars: 9 4 4;
       text-wrap: pretty;
     }
-  }
-  :global(html[lang="en"]) .ltsuan-detail-body:not(.ltsuan-case) :global(h2),
-  :global(html[lang="en"]) .ltsuan-detail-body :global(h3) {
-    font-size: 18px;
+    :global(html[lang="en"]) .ltsuan-detail-body:not(.ltsuan-case) :global(h2),
+    :global(html[lang="en"]) .ltsuan-detail-body :global(h3) {
+      font-size: 17px;
+    }
   }
   @media (max-width: 1024px) {
     .ltsuan-detail-grid {
