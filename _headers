@@ -1,0 +1,7 @@
+# Hashed build files never change under the same name
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Photos keep their filename, so browsers re-check them after a week
+/images/*
+  Cache-Control: public, max-age=604800
