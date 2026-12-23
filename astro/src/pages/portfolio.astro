@@ -14,7 +14,7 @@ const alternateHrefs = [
   { hreflang: 'zh-TW', href: 'https://letsuan.com/zh-TW/portfolio' },
   { hreflang: 'x-default', href: canonical },
 ];
-const ogImage = 'https://letsuan.com/assets/logo.png';
+const ogImage = 'https://letsuan.com/images/og-portfolio-letsuan-design.jpg';
 
 const pageJsonLd = {
   '@context': 'https://schema.org',
@@ -58,7 +58,7 @@ const pageJsonLd = {
 };
 ---
 
-<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} jsonLd={[organizationJsonLd, pageJsonLd]} alternateHrefs={alternateHrefs}>
+<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} ogImageWidth={1200} ogImageHeight={630} ogImageAlt="Visitor walking past illuminated glass display niches with ceramics and bronzes" jsonLd={[organizationJsonLd, pageJsonLd]} alternateHrefs={alternateHrefs}>
   <div class="ltsuan-page">
     <Nav active="exhibition" zhHref="/zh-TW/portfolio" />
 

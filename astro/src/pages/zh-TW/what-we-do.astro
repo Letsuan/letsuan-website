@@ -12,7 +12,7 @@ const alternateHrefs = [
   { hreflang: 'zh-TW', href: canonical },
   { hreflang: 'x-default', href: 'https://letsuan.com/what-we-do' },
 ];
-const ogImage = 'https://letsuan.com/assets/logo.png';
+const ogImage = 'https://letsuan.com/images/og-what-we-do-letsuan-design.jpg';
 
 const pageJsonLd = {
   '@context': 'https://schema.org',
@@ -85,7 +85,7 @@ const capabilities = [
 ];
 ---
 
-<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} jsonLd={[organizationJsonLdZh, pageJsonLd]} lang="zh-TW" alternateHrefs={alternateHrefs}>
+<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} ogImageWidth={1200} ogImageHeight={630} ogImageAlt="牆面與地面布滿投影校準格線的沉浸式展示空間" jsonLd={[organizationJsonLdZh, pageJsonLd]} lang="zh-TW" alternateHrefs={alternateHrefs}>
   <div class="ltsuan-page">
     <Nav active="what-we-do" enHref="/what-we-do" />
 

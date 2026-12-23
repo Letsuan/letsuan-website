@@ -12,7 +12,7 @@ const alternateHrefs = [
   { hreflang: 'zh-TW', href: 'https://letsuan.com/zh-TW/what-we-do' },
   { hreflang: 'x-default', href: canonical },
 ];
-const ogImage = 'https://letsuan.com/assets/logo.png';
+const ogImage = 'https://letsuan.com/images/og-what-we-do-letsuan-design.jpg';
 
 const pageJsonLd = {
   '@context': 'https://schema.org',
@@ -85,7 +85,7 @@ const capabilities = [
 ];
 ---
 
-<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} jsonLd={[organizationJsonLd, pageJsonLd]} alternateHrefs={alternateHrefs}>
+<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} ogImageWidth={1200} ogImageHeight={630} ogImageAlt="Immersive projection space with calibration grids mapped across the walls and floor" jsonLd={[organizationJsonLd, pageJsonLd]} alternateHrefs={alternateHrefs}>
   <div class="ltsuan-page">
     <Nav active="what-we-do" zhHref="/zh-TW/what-we-do" />
 

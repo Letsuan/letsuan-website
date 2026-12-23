@@ -12,7 +12,7 @@ const alternateHrefs = [
   { hreflang: 'zh-TW', href: 'https://letsuan.com/zh-TW/about' },
   { hreflang: 'x-default', href: canonical },
 ];
-const ogImage = 'https://letsuan.com/assets/logo.png';
+const ogImage = 'https://letsuan.com/images/og-about-letsuan-design.jpg';
 
 const stats = [
   { value: '42+', label: 'PROJECTS DELIVERED' },
@@ -119,7 +119,7 @@ const faqJsonLd = {
 };
 ---
 
-<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} jsonLd={[organizationJsonLd, pageJsonLd, faqJsonLd]} alternateHrefs={alternateHrefs}>
+<Layout title={title} description={description} canonical={canonical} ogImage={ogImage} ogImageWidth={1200} ogImageHeight={630} ogImageAlt="Two visitors standing in the blue-lit Masters of Marine Illusion exhibition" jsonLd={[organizationJsonLd, pageJsonLd, faqJsonLd]} alternateHrefs={alternateHrefs}>
   <div class="ltsuan-page">
     <Nav active="about" zhHref="/zh-TW/about" />
 
