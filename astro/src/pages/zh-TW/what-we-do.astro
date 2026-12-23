@@ -37,7 +37,7 @@ const pageJsonLd = {
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '展覽設計', description: '為博物館與文化場館打造敘事導向的展覽與沉浸式裝置。' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '室內設計', description: '依照人們實際的移動與聚集方式規劃的商業與機構室內空間。' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '視覺設計', description: '透過識別系統、指標與環境圖像，讓品牌貫穿實體空間。' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '工程建造', description: '自有製作團隊與工地管理，將設計從圖面化為實體。' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '工程建造', description: '工廠製作與工地管理，將設計從圖面化為實體。' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '多媒體互動設計', description: '感應觸發、投影與互動螢幕等多媒體裝置的技術規劃與軟硬體整合。' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '古蹟與零損傷工程', description: '為受保護建物與古蹟場域設計的自立式、零穿孔結構系統，在不觸碰原始構造的前提下，承載完整的景觀與機電設備荷重。' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'IP 授權展覽執行', description: '依授權方規範執行：角色還原度、官方指定色號與完工品質，皆透過現場直接督導與驗收把關。' } },
@@ -53,7 +53,7 @@ const pageJsonLd = {
 };
 
 const processSteps = [
-  { id: '01', en: 'Feasibility', zh: '需求與可行性評估', title: '田野、文物、口述與科學資料的梳理與轉譯', desc: '在動筆繪圖前，先完成現地會勘、法規與結構限制盤點，以及客戶需求確認，把基地條件與預算天花板一次盤點清楚，避免設計階段做出中途才發現無法施作的方案。', outcome: '第一階段結束：釐清專案限制，並確立預算上限。' },
+  { id: '01', en: 'Feasibility', zh: '需求與可行性評估', title: '設計開始前，先看清場地、法規與預算', desc: '在動筆繪圖前，先完成現地會勘、法規與結構限制盤點，以及客戶需求確認，把基地條件與預算天花板一次盤點清楚，避免設計階段做出中途才發現無法施作的方案。', outcome: '第一階段結束：釐清專案限制，並確立預算上限。' },
   { id: '02', en: 'Design & Engineering', zh: '概念與展示設計', title: '從核心提問出發，定義敘事框架', desc: '設計與結構工程同步進行，讓概念從第一天起就能在基地與法規限制內落地施作，建築、結構與機電圖面同步校對，降低施工階段才發現衝突、必須回頭改圖的風險。', outcome: '第二階段結束：提出可據以施作的完整圖面與結構方案。' },
   { id: '03', en: 'Fabrication & Testing', zh: '製作與測試', title: '', desc: '工廠製作，機電、燈光與影音系統在出廠前完成測試，每個單元出廠前都經過組裝試運轉與品管檢核，把問題留在工廠解決，而不是留到現場才處理。', outcome: '第三階段結束：完成單元製作與出廠前測試。' },
   { id: '04', en: 'On-site Installation', zh: '工程安裝', title: '同一團隊進場組裝，確保圖面與現場一致', desc: '在工地管理下依排程逐工種進場安裝，並與場館營運及第三方查驗單位協調配合，同步控管進度與品質，確保每個工種銜接時圖面與現場保持一致。', outcome: '第四階段結束：進場安裝施工，完成系統整合。' },
@@ -80,7 +80,7 @@ const capabilities = [
   { zh: '高精度環境控制', en: 'Precision Environmental Control', desc: '針對 VR、影音與互動系統，以嚴謹數值公差打造均勻照度、隔音效果與感應敏感度兼具的環境。', img: '/images/notre-dame-profile-line-letsuan-design.jpg', imgPosition: 'center 15%', alt: 'Three visitors in profile wearing VR headsets and backpacks against a black-and-white graphic mural', evidenceHref: './project-notre-dame', evidenceLabel: '永恆聖母院' },
   { zh: '結構與耐震工程', en: 'Structural & Seismic Engineering', desc: '自立式與懸吊結構自設計階段起，即依當地耐震安全係數進行設計與評估。', img: '/images/dragon-to-beast-sauropod-skeletons-being-installed-in-outdoor-letsuan-design.jpg', alt: 'From Dragon to Beast — Sauropod skeletons being installed in outdoor courtyard', evidenceHref: './project-dragon-to-beast', evidenceLabel: '從龍到獸' },
   { zh: '壓縮工期現場管理', en: 'Compressed-Timeline Site Management', desc: '分階段跨工種排程與多方協調，在共用通道、天候與法規審查等現實限制下，如期達成固定開幕日。', img: '/images/wang-ye-worship-donggang-01-letsuan-design.jpg', alt: '天狩神兵——東港迎王祭展覽', evidenceHref: './project-wang-ye-donggang', evidenceLabel: '東港迎王特展' },
-  { zh: '製作與廢棄物管理', en: 'In-House Fabrication & Waste Management', desc: '單元與裝置於工廠製作後運至現場組裝，讓材料與人力全程可追溯，並降低現場廢棄物與干擾。', img: '/images/offshore-wind-om-learning-center-01-letsuan-design.jpg', alt: '離岸風電運維中心——會議室牆面為沃旭「Love your home」地球壁畫，前方為會議桌', evidenceHref: './project-offshore-wind', evidenceLabel: '風動台灣' },
+  { zh: '製作與廢棄物管理', en: 'Fabrication & Waste Management', desc: '單元與裝置於工廠製作後運至現場組裝，讓材料與人力全程可追溯，並降低現場廢棄物與干擾。', img: '/images/offshore-wind-om-learning-center-01-letsuan-design.jpg', alt: '離岸風電運維中心——會議室牆面為沃旭「Love your home」地球壁畫，前方為會議桌', evidenceHref: './project-offshore-wind', evidenceLabel: '風動台灣' },
   { zh: '海外遠端交付', en: 'Remote International Delivery', desc: '提供精確到位的完整施工文件，讓海外當地團隊無需現場督導，即可完成製作、展示設計與安裝。', img: '/images/la-fortuna-bordada-exhibition-banner-museo-entrance-letsuan-design.jpg', alt: 'La Fortuna Bordada exhibition banner at the Museo Nacional de Artes Decorativas entrance', evidenceHref: './project-la-fortuna-bordada', evidenceLabel: '美麗與吉祥' },
 ];
 ---
@@ -128,7 +128,7 @@ const capabilities = [
           <div class="ltsuan-why-cols">
             <div class="ltsuan-why-text">
               <p>許多展覽在圖面上很美，到了現場卻走了味。往往是因為策展、設計、施工分屬不同廠商，責任分散，最後的落差，只能由觀眾承擔。</p>
-              <p>麗荃選擇了一條更重、也更負責的路，從策展框架到開幕前最後一次走場點燈，由同一個團隊負責到底。木作、鐵件、燈光與多媒體，皆由同一群人整合製作與現場校準。</p>
+              <p>麗荃選擇了一條更重、也更負責的路，從策展框架到開幕前最後一次走場點燈，由同一個團隊負責到底。木作、鐵件、燈光與多媒體，皆由同一個團隊直接設計、規劃、管理、監督與現場校準。</p>
               <p>當圖面與現場由同一群人守護，敘事才不會在工地裡走散，展覽才能如承諾般被完整體驗。</p>
             </div>
             <div class="ltsuan-why-card-col">
