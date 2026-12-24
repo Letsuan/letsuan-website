@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import Nav from '../components/Nav.astro';
 import { organizationJsonLd } from '../data/organization';
 
-const title = 'Letsuan Design | Contact Us';
-const description = 'Get in touch with Letsuan Design about your next exhibition, interior or construction project, based in Taichung, Taiwan.';
+const title = "Contact Letsuan Design | Exhibition & Interior Projects";
+const description = "Planning an exhibition or an interior? Tell us about the venue, the dates and what you need. We reply within three business days.";
 const canonical = 'https://letsuan.com/contact';
 const alternateHrefs = [
   { hreflang: 'en', href: canonical },
@@ -60,7 +60,7 @@ const email = 'info@letsuan.com';
     <div class="ltsuan-container">
     <section id="hero">
       <h1 class="ltsuan-h1">Let's Talk About Your Space.</h1>
-      <p class="ltsuan-lead">Tell us about your project and we'll get back to you within two business days of your submission.</p>
+      <p class="ltsuan-lead">Tell us about your project and we'll get back to you within three business days of your submission.</p>
     </section>
 
     <section id="contact-body">
@@ -87,7 +87,7 @@ const email = 'info@letsuan.com';
         </div>
         <div class="ltsuan-respond-box">
           <div class="ltsuan-respond-eyebrow">HOW WE RESPOND</div>
-          <p class="ltsuan-respond-copy">Every form submission below is emailed straight to our team, and we reply within two business days. Project details and budget figures are kept confidential, and we routinely sign NDAs for government and corporate clients.</p>
+          <p class="ltsuan-respond-copy">Every form submission below is emailed straight to our team, and we reply within three business days. Project details and budget figures are kept confidential, and we routinely sign NDAs for government and corporate clients.</p>
         </div>
       </div>
       <div class="ltsuan-form-col">
@@ -235,7 +235,7 @@ const email = 'info@letsuan.com';
       });
       const result = await res.json();
       if (result.success) {
-        status.textContent = "Thanks. We'll get back to you within two business days.";
+        status.textContent = "Thanks. We'll get back to you within three business days.";
         status.className = 'ltsuan-form-status is-success';
         form.reset();
         // @ts-ignore

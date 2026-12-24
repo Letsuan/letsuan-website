@@ -3,8 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import Nav from '../../components/zh-TW/Nav.astro';
 import { organizationJsonLdZh } from '../../data/organization';
 
-const title = '麗荃室內裝修 | 聯絡我們';
-const description = '歡迎與麗荃室內裝修聯繫，討論您下一個展覽、室內設計或工程專案，我們的工作室位於台灣台中。';
+const title = "聯絡麗荃｜展場設計、室內裝修洽詢";
+const description = "有展覽或空間要做，歡迎把場地、時間和需求寫給我們，三個工作天內回覆。";
 const canonical = 'https://letsuan.com/zh-TW/contact';
 const alternateHrefs = [
   { hreflang: 'en', href: 'https://letsuan.com/contact' },
@@ -60,7 +60,7 @@ const email = 'info@letsuan.com';
     <div class="ltsuan-container">
     <section id="hero">
       <h1 class="ltsuan-h1">讓我們聊聊您的空間。</h1>
-      <p class="ltsuan-lead">告訴我們您的專案，送出後我們會在兩個工作天內回覆您。</p>
+      <p class="ltsuan-lead">告訴我們您的專案，送出後我們會在三個工作天內回覆您。</p>
     </section>
 
     <section id="contact-body">
@@ -87,7 +87,7 @@ const email = 'info@letsuan.com';
         </div>
         <div class="ltsuan-respond-box">
           <div class="ltsuan-respond-eyebrow">我們如何回覆</div>
-          <p class="ltsuan-respond-copy">以下表單送出後會直接寄送至我們的團隊信箱，我們會在兩個工作天內回覆。專案細節與預算資訊將保密處理。我們經常為政府機關與企業客戶簽署NDA保密協議。</p>
+          <p class="ltsuan-respond-copy">以下表單送出後會直接寄送至我們的團隊信箱，我們會在三個工作天內回覆。專案細節與預算資訊將保密處理。我們經常為政府機關與企業客戶簽署NDA保密協議。</p>
         </div>
       </div>
       <div class="ltsuan-form-col">
@@ -235,7 +235,7 @@ const email = 'info@letsuan.com';
       });
       const result = await res.json();
       if (result.success) {
-        status.textContent = '謝謝您的訊息，我們會在兩個工作天內回覆您。';
+        status.textContent = '謝謝您的訊息，我們會在三個工作天內回覆您。';
         status.className = 'ltsuan-form-status is-success';
         form.reset();
         // @ts-ignore
