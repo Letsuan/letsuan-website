@@ -24,7 +24,8 @@ const stats = [
 function splitParagraph(text: string) {
   const m = text.match(/^(First|Second|Third|In addition)([,])/);
   if (!m) return { marker: null as string | null, rest: text };
-  return { marker: m[1], rest: text.slice(m[0].length) };
+  const rest = text.slice(m[0].length).trimStart();
+  return { marker: m[1], rest: rest.charAt(0).toUpperCase() + rest.slice(1) };
 }
 
 const esgItems = [
@@ -368,7 +369,8 @@ const faqJsonLd = {
   function splitParagraphClient(text: string) {
     const m = text.match(/^(First|Second|Third|In addition)([,])/);
     if (!m) return { marker: null as string | null, rest: text };
-    return { marker: m[1], rest: text.slice(m[0].length) };
+    const rest = text.slice(m[0].length).trimStart();
+  return { marker: m[1], rest: rest.charAt(0).toUpperCase() + rest.slice(1) };
   }
 
   const esgTrack = document.querySelector<HTMLElement>('.ltsuan-process-line-track');
