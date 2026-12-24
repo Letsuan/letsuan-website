@@ -17,15 +17,15 @@ const faqs = [
   {
     group: 'SERVICES & SCOPE',
     items: [
-      { q: 'What services does Letsuan Design provide?', a: 'We provide end-to-end exhibition, interior, and visual design — from curatorial concept and spatial planning through graphic design, fabrication, and on-site construction. Most projects are delivered as a single point of contact from concept to installation.' },
-      { q: 'What types of clients and projects do you work with?', a: 'We work primarily with museums, government agencies, and corporate clients on exhibitions, permanent galleries, brand environments, and public installations — as well as smaller-scale interior and graphic design projects.' },
+      { q: 'What services does Letsuan Design provide?', a: 'We provide end-to-end exhibition, interior, and visual design, from curatorial concept and spatial planning through graphic design, fabrication, and on-site construction. Most projects are delivered as a single point of contact from concept to installation.' },
+      { q: 'What types of clients and projects do you work with?', a: 'We work primarily with museums, government agencies, and corporate clients on exhibitions, permanent galleries, brand environments, and public installations, as well as smaller-scale interior and graphic design projects.' },
       { q: 'Do you work outside Taiwan?', a: "Yes. While most of our work is based in Taiwan, we've delivered projects internationally, including exhibitions in Spain." },
     ],
   },
   {
     group: 'HOW WE WORK',
     items: [
-      { q: 'How do you start a new project, and how long does it usually take?', a: "Every project begins with understanding the site, the audience, and the client's goals, followed by concept development and engineering. Timelines vary by scope — one to two months for a small fitment project, six months to a year for a large-scale museum exhibition with custom fabrication." },
+      { q: 'How do you start a new project, and how long does it usually take?', a: "Every project begins with understanding the site, the audience, and the client's goals, followed by concept development and engineering. Timelines vary by scope: one to two months for a small fitment project, six months to a year for a large-scale museum exhibition with custom fabrication." },
       { q: 'Do you handle construction and fabrication, or only design?', a: 'We handle both. Our in-house team manages design development through construction, fabrication, and installation, so the same team that designs the space also builds it.' },
       { q: 'Do you provide 3D visualizations or concept renderings before construction?', a: 'Yes. Every project moves through concept renderings and 3D visualizations before fabrication begins, so clients can review and approve the design intent ahead of construction.' },
     ],
@@ -33,7 +33,7 @@ const faqs = [
   {
     group: 'TERMS & PRACTICALITIES',
     items: [
-      { q: 'What is the typical project budget range?', a: "We don't publish set pricing — every project is scoped and quoted individually based on size, materials, and construction complexity. Get in touch with your project details for an estimate." },
+      { q: 'What is the typical project budget range?', a: "We don't publish set pricing. Every project is scoped and quoted individually based on size, materials, and construction complexity. Get in touch with your project details for an estimate." },
       { q: 'Do you sign NDAs or protect client confidentiality?', a: 'Yes. We routinely sign NDAs for government and corporate clients, and treat all project materials, including briefs, budgets, and unreleased content, as confidential throughout and after the engagement.' },
       { q: 'Do you provide maintenance after an exhibition or installation is completed?', a: 'Yes. Maintenance is included during the warranty period, and we continue to offer paid maintenance support on a case-by-case basis after the warranty expires.' },
     ],
@@ -60,7 +60,7 @@ const email = 'info@letsuan.com';
     <div class="ltsuan-container">
     <section id="hero">
       <h1 class="ltsuan-h1">Let's Talk About Your Space.</h1>
-      <p class="ltsuan-lead">Tell us about your project — we'll get back to you within two business days of your submission.</p>
+      <p class="ltsuan-lead">Tell us about your project and we'll get back to you within two business days of your submission.</p>
     </section>
 
     <section id="contact-body">
@@ -87,7 +87,7 @@ const email = 'info@letsuan.com';
         </div>
         <div class="ltsuan-respond-box">
           <div class="ltsuan-respond-eyebrow">HOW WE RESPOND</div>
-          <p class="ltsuan-respond-copy">Every form submission below is emailed straight to our team, and we reply within two business days. Project details and budget figures are kept confidential — we routinely sign NDAs for government and corporate clients.</p>
+          <p class="ltsuan-respond-copy">Every form submission below is emailed straight to our team, and we reply within two business days. Project details and budget figures are kept confidential, and we routinely sign NDAs for government and corporate clients.</p>
         </div>
       </div>
       <div class="ltsuan-form-col">
@@ -235,7 +235,7 @@ const email = 'info@letsuan.com';
       });
       const result = await res.json();
       if (result.success) {
-        status.textContent = "Thanks — we'll get back to you within two business days.";
+        status.textContent = "Thanks. We'll get back to you within two business days.";
         status.className = 'ltsuan-form-status is-success';
         form.reset();
         // @ts-ignore
@@ -245,7 +245,7 @@ const email = 'info@letsuan.com';
         throw new Error(result.error || 'Submission failed');
       }
     } catch (err) {
-      status.textContent = 'Something went wrong — please email us directly instead.';
+      status.textContent = 'Something went wrong. Please email us directly instead.';
       status.className = 'ltsuan-form-status is-error';
     } finally {
       submitBtn.disabled = false;
