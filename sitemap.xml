@@ -1,35 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <!-- ==================== English / Main Site ==================== -->
 
   <url>
     <loc>https://letsuan.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/what-we-do</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/what-we-do"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/what-we-do"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/what-we-do"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/about"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/portfolio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/portfolio"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/portfolio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/portfolio"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/contact"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/privacy-policy"/>
     <lastmod>2026-09-04</lastmod>
   </url>
 
@@ -38,6 +56,9 @@
 
   <url>
     <loc>https://letsuan.com/project-air-force-academy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-air-force-academy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-air-force-academy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-air-force-academy"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/air-force-academy-eagle-sculpture-installation-with-archway-letsuan-design.jpg</image:loc>
@@ -75,6 +96,9 @@
 
   <url>
     <loc>https://letsuan.com/project-amazing-homeland</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-amazing-homeland"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-amazing-homeland"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-amazing-homeland"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/amazing-homeland-indigenous-garment-display-wall-with-hanging-letsuan-design.jpg</image:loc>
@@ -96,6 +120,9 @@
 
   <url>
     <loc>https://letsuan.com/project-art-gallery-culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-art-gallery-culture"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-art-gallery-culture"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-art-gallery-culture"/>
     <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/art-gallery-culture-ministry-of-culture-exhibition-ceiling-letsuan-design.jpg</image:loc>
@@ -129,6 +156,9 @@
 
   <url>
     <loc>https://letsuan.com/project-asian-art-biennial</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-asian-art-biennial"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-asian-art-biennial"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-asian-art-biennial"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/asian-art-biennial-i-love-taiwan-zhuyin-entrance-sign-letsuan-design.jpg</image:loc>
@@ -154,6 +184,9 @@
 
   <url>
     <loc>https://letsuan.com/project-beyond-just-an-exhibition</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-beyond-just-an-exhibition"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-beyond-just-an-exhibition"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-beyond-just-an-exhibition"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/beyond-exhibition-visitors-interacting-with-pulsating-valley-letsuan-design.jpg</image:loc>
@@ -199,6 +232,9 @@
 
   <url>
     <loc>https://letsuan.com/project-cat-art</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-cat-art"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-cat-art"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-cat-art"/>
     <lastmod>2026-09-18</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/cat-art-dream-painting-cat-parody-with-visitor-letsuan-design.jpg</image:loc>
@@ -248,6 +284,9 @@
 
   <url>
     <loc>https://letsuan.com/project-changhua-flower</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-changhua-flower"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-changhua-flower"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-changhua-flower"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/changhua-flower-orsted-pavilion-curved-feature-wall-letsuan-design.jpg</image:loc>
@@ -281,6 +320,9 @@
 
   <url>
     <loc>https://letsuan.com/project-detective-conan-taipei</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-detective-conan-taipei"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-detective-conan-taipei"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-detective-conan-taipei"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/detective-conan-taipei-01-letsuan-design.jpg</image:loc>
@@ -366,6 +408,9 @@
 
   <url>
     <loc>https://letsuan.com/project-detention-pier2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-detention-pier2"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-detention-pier2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-detention-pier2"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/detention-pier2-detention-reality-experience-metal-wall-letsuan-design.jpg</image:loc>
@@ -439,6 +484,9 @@
 
   <url>
     <loc>https://letsuan.com/project-dragon-to-beast</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-dragon-to-beast"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-dragon-to-beast"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-dragon-to-beast"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/dragon-to-beast-sauropod-skeletons-being-installed-in-outdoor-letsuan-design.jpg</image:loc>
@@ -504,6 +552,9 @@
 
   <url>
     <loc>https://letsuan.com/project-engineering-construction</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-engineering-construction"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-engineering-construction"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-engineering-construction"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/engineering-construction-circular-exhibition-hall-with-central-planter-letsuan-design.jpg</image:loc>
@@ -537,6 +588,9 @@
 
   <url>
     <loc>https://letsuan.com/project-fullchamp-brochure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-fullchamp-brochure"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-fullchamp-brochure"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-fullchamp-brochure"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/fullchamp-brochure-fullchamp-forged-metal-solutions-brochure-letsuan-design.jpg</image:loc>
@@ -554,6 +608,9 @@
 
   <url>
     <loc>https://letsuan.com/project-green-energy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-green-energy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-green-energy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-green-energy"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/green-energy-vision-pavilion-tiered-concrete-planter-wall-letsuan-design.jpg</image:loc>
@@ -607,6 +664,9 @@
 
   <url>
     <loc>https://letsuan.com/project-hakka-culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-hakka-culture"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-hakka-culture"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-hakka-culture"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/hakka-culture-entrance-feature-wall-with-tree-cutout-letsuan-design.jpg</image:loc>
@@ -632,6 +692,9 @@
 
   <url>
     <loc>https://letsuan.com/project-jehol-biota</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-jehol-biota"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-jehol-biota"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-jehol-biota"/>
     <lastmod>2026-09-18</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/jehol-biota-exhibition-01-letsuan-design.jpg</image:loc>
@@ -689,6 +752,9 @@
 
   <url>
     <loc>https://letsuan.com/project-just-only-environment</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-just-only-environment"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-just-only-environment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-just-only-environment"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/just-only-environment-paper-pulp-mold-technology-brochure-cover-letsuan-design.jpg</image:loc>
@@ -714,6 +780,9 @@
 
   <url>
     <loc>https://letsuan.com/project-la-fortuna-bordada</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-la-fortuna-bordada"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-la-fortuna-bordada"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-la-fortuna-bordada"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/la-fortuna-bordada-exhibition-banner-museo-entrance-letsuan-design.jpg</image:loc>
@@ -751,6 +820,9 @@
 
   <url>
     <loc>https://letsuan.com/project-led-kinetic</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-led-kinetic"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-led-kinetic"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-led-kinetic"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/universe-led-kinetic-light-01-letsuan-design.jpg</image:loc>
@@ -764,6 +836,9 @@
 
   <url>
     <loc>https://letsuan.com/project-marine-illusion</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-marine-illusion"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-marine-illusion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-marine-illusion"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/marine-illusion-visitors-exploring-the-masters-of-marine-letsuan-design.jpg</image:loc>
@@ -797,6 +872,9 @@
 
   <url>
     <loc>https://letsuan.com/project-satoumi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-satoumi"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-satoumi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-satoumi"/>
     <lastmod>2026-09-22</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/satoumi-marine-conservation-center-entrance-mural-letsuan-design.jpg</image:loc>
@@ -814,6 +892,9 @@
 
   <url>
     <loc>https://letsuan.com/project-missing-scientist</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-missing-scientist"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-missing-scientist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-missing-scientist"/>
     <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/missing-scientist-visitor-viewing-curved-gallery-wall-letsuan-design.jpg</image:loc>
@@ -843,6 +924,9 @@
 
   <url>
     <loc>https://letsuan.com/project-mobile-museum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-mobile-museum"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-mobile-museum"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-mobile-museum"/>
     <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/mobile-museum-exhibition-01-letsuan-design.jpg</image:loc>
@@ -876,6 +960,9 @@
 
   <url>
     <loc>https://letsuan.com/project-nmh-highlights</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-nmh-highlights"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-nmh-highlights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-nmh-highlights"/>
     <lastmod>2026-09-04</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/nmh-collection-highlights-visitor-bronze-case-letsuan-design.jpg</image:loc>
@@ -921,6 +1008,9 @@
 
   <url>
     <loc>https://letsuan.com/project-nmns-teldap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-nmns-teldap"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-nmns-teldap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-nmns-teldap"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/nmns-teldap-digital-archives-01-letsuan-design.jpg</image:loc>
@@ -938,6 +1028,9 @@
 
   <url>
     <loc>https://letsuan.com/project-notre-dame</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-notre-dame"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-notre-dame"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-notre-dame"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/notre-dame-vr-group-letsuan-design.jpg</image:loc>
@@ -975,6 +1068,9 @@
 
   <url>
     <loc>https://letsuan.com/project-offshore-wind</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-offshore-wind"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-offshore-wind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-offshore-wind"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/offshore-wind-om-learning-center-01-letsuan-design.jpg</image:loc>
@@ -1016,6 +1112,9 @@
 
   <url>
     <loc>https://letsuan.com/project-orsted-climate-expo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-orsted-climate-expo"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-orsted-climate-expo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-orsted-climate-expo"/>
     <lastmod>2026-09-04</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/orsted-climate-expo-2024-01-letsuan-design.jpg</image:loc>
@@ -1033,6 +1132,9 @@
 
   <url>
     <loc>https://letsuan.com/project-orsted-energy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-orsted-energy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-orsted-energy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-orsted-energy"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/energy-taiwan-orsted-2022-01-letsuan-design.jpg</image:loc>
@@ -1050,6 +1152,9 @@
 
   <url>
     <loc>https://letsuan.com/project-securities-office</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-securities-office"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-securities-office"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-securities-office"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/securities-company-office-design-02-letsuan-design.jpg</image:loc>
@@ -1095,6 +1200,9 @@
 
   <url>
     <loc>https://letsuan.com/project-serialization-anniversary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-serialization-anniversary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-serialization-anniversary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-serialization-anniversary"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/conan-anniv-conan-exhibit-exterior-keyhole-cube-letsuan-design.jpg</image:loc>
@@ -1156,6 +1264,9 @@
 
   <url>
     <loc>https://letsuan.com/project-story-telling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-story-telling"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-story-telling"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-story-telling"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/ancient-people-storytelling-exhibition-01-letsuan-design.jpg</image:loc>
@@ -1197,6 +1308,9 @@
 
   <url>
     <loc>https://letsuan.com/project-tccge-deck</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-tccge-deck"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-tccge-deck"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-tccge-deck"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/tccge-observation-deck-zhangbin-01-letsuan-design.jpg</image:loc>
@@ -1230,6 +1344,9 @@
 
   <url>
     <loc>https://letsuan.com/project-tibetan-thangka</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-tibetan-thangka"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-tibetan-thangka"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-tibetan-thangka"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/tibetan-thangka-visitor-viewing-scroll-row-white-gallery-letsuan-design.jpg</image:loc>
@@ -1263,6 +1380,9 @@
 
   <url>
     <loc>https://letsuan.com/project-tokyo-ghost-hospital</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-tokyo-ghost-hospital"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-tokyo-ghost-hospital"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-tokyo-ghost-hospital"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/tokyo-ghost-hospital-exhibition-08-letsuan-design.jpg</image:loc>
@@ -1324,6 +1444,9 @@
 
   <url>
     <loc>https://letsuan.com/project-wang-ye-donggang</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-wang-ye-donggang"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-wang-ye-donggang"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-wang-ye-donggang"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/wang-ye-worship-donggang-01-letsuan-design.jpg</image:loc>
@@ -1349,6 +1472,9 @@
 
   <url>
     <loc>https://letsuan.com/project-westernmost-point</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-westernmost-point"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-westernmost-point"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-westernmost-point"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/westernmost-point-friends-polaroid-photo-letsuan-design.jpg</image:loc>
@@ -1390,6 +1516,9 @@
 
   <url>
     <loc>https://letsuan.com/project-world-semiconductors</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-world-semiconductors"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-world-semiconductors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-world-semiconductors"/>
     <lastmod>2026-09-03</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/world-of-semiconductors-01-letsuan-design.jpg</image:loc>
@@ -1411,6 +1540,9 @@
 
   <url>
     <loc>https://letsuan.com/project-yokai-world</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-yokai-world"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-yokai-world"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-yokai-world"/>
     <lastmod>2026-09-14</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/yokai-world-exhibition-hero-letsuan-design.jpg</image:loc>
@@ -1463,31 +1595,49 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/zh-TW/what-we-do</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/what-we-do"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/what-we-do"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/what-we-do"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/zh-TW/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/about"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/zh-TW/portfolio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/portfolio"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/portfolio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/portfolio"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/zh-TW/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/contact"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://letsuan.com/zh-TW/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/privacy-policy"/>
     <lastmod>2026-09-04</lastmod>
   </url>
 
@@ -1496,6 +1646,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-air-force-academy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-air-force-academy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-air-force-academy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-air-force-academy"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/air-force-academy-eagle-sculpture-installation-with-archway-letsuan-design.jpg</image:loc>
@@ -1533,6 +1686,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-amazing-homeland</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-amazing-homeland"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-amazing-homeland"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-amazing-homeland"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/amazing-homeland-indigenous-garment-display-wall-with-hanging-letsuan-design.jpg</image:loc>
@@ -1554,6 +1710,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-art-gallery-culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-art-gallery-culture"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-art-gallery-culture"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-art-gallery-culture"/>
     <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/art-gallery-culture-ministry-of-culture-exhibition-ceiling-letsuan-design.jpg</image:loc>
@@ -1587,6 +1746,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-asian-art-biennial</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-asian-art-biennial"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-asian-art-biennial"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-asian-art-biennial"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/asian-art-biennial-i-love-taiwan-zhuyin-entrance-sign-letsuan-design.jpg</image:loc>
@@ -1612,6 +1774,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-beyond-just-an-exhibition</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-beyond-just-an-exhibition"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-beyond-just-an-exhibition"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-beyond-just-an-exhibition"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/beyond-exhibition-visitors-interacting-with-pulsating-valley-letsuan-design.jpg</image:loc>
@@ -1657,6 +1822,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-cat-art</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-cat-art"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-cat-art"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-cat-art"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/cat-art-dream-painting-cat-parody-with-visitor-letsuan-design.jpg</image:loc>
@@ -1706,6 +1874,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-changhua-flower</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-changhua-flower"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-changhua-flower"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-changhua-flower"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/changhua-flower-orsted-pavilion-curved-feature-wall-letsuan-design.jpg</image:loc>
@@ -1739,6 +1910,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-detective-conan-taipei</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-detective-conan-taipei"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-detective-conan-taipei"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-detective-conan-taipei"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/detective-conan-taipei-01-letsuan-design.jpg</image:loc>
@@ -1824,6 +1998,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-detention-pier2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-detention-pier2"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-detention-pier2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-detention-pier2"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/detention-pier2-detention-reality-experience-metal-wall-letsuan-design.jpg</image:loc>
@@ -1897,6 +2074,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-dragon-to-beast</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-dragon-to-beast"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-dragon-to-beast"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-dragon-to-beast"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/dragon-to-beast-sauropod-skeletons-being-installed-in-outdoor-letsuan-design.jpg</image:loc>
@@ -1962,6 +2142,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-engineering-construction</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-engineering-construction"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-engineering-construction"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-engineering-construction"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/engineering-construction-circular-exhibition-hall-with-central-planter-letsuan-design.jpg</image:loc>
@@ -1995,6 +2178,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-fullchamp-brochure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-fullchamp-brochure"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-fullchamp-brochure"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-fullchamp-brochure"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/fullchamp-brochure-fullchamp-forged-metal-solutions-brochure-letsuan-design.jpg</image:loc>
@@ -2012,6 +2198,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-green-energy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-green-energy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-green-energy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-green-energy"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/green-energy-vision-pavilion-tiered-concrete-planter-wall-letsuan-design.jpg</image:loc>
@@ -2065,6 +2254,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-hakka-culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-hakka-culture"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-hakka-culture"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-hakka-culture"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/hakka-culture-entrance-feature-wall-with-tree-cutout-letsuan-design.jpg</image:loc>
@@ -2090,6 +2282,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-jehol-biota</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-jehol-biota"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-jehol-biota"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-jehol-biota"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/jehol-biota-exhibition-01-letsuan-design.jpg</image:loc>
@@ -2143,6 +2338,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-just-only-environment</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-just-only-environment"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-just-only-environment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-just-only-environment"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/just-only-environment-paper-pulp-mold-technology-brochure-cover-letsuan-design.jpg</image:loc>
@@ -2168,6 +2366,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-la-fortuna-bordada</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-la-fortuna-bordada"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-la-fortuna-bordada"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-la-fortuna-bordada"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/la-fortuna-bordada-exhibition-banner-museo-entrance-letsuan-design.jpg</image:loc>
@@ -2205,6 +2406,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-led-kinetic</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-led-kinetic"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-led-kinetic"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-led-kinetic"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/universe-led-kinetic-light-01-letsuan-design.jpg</image:loc>
@@ -2218,6 +2422,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-marine-illusion</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-marine-illusion"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-marine-illusion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-marine-illusion"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/marine-illusion-visitors-exploring-the-masters-of-marine-letsuan-design.jpg</image:loc>
@@ -2251,6 +2458,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-satoumi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-satoumi"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-satoumi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-satoumi"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/satoumi-marine-conservation-center-entrance-mural-letsuan-design.jpg</image:loc>
@@ -2268,6 +2478,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-missing-scientist</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-missing-scientist"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-missing-scientist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-missing-scientist"/>
     <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/missing-scientist-visitor-viewing-curved-gallery-wall-letsuan-design.jpg</image:loc>
@@ -2297,6 +2510,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-mobile-museum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-mobile-museum"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-mobile-museum"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-mobile-museum"/>
     <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/mobile-museum-exhibition-01-letsuan-design.jpg</image:loc>
@@ -2330,6 +2546,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-nmh-highlights</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-nmh-highlights"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-nmh-highlights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-nmh-highlights"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/nmh-collection-highlights-visitor-bronze-case-letsuan-design.jpg</image:loc>
@@ -2371,6 +2590,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-nmns-teldap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-nmns-teldap"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-nmns-teldap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-nmns-teldap"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/nmns-teldap-digital-archives-01-letsuan-design.jpg</image:loc>
@@ -2388,6 +2610,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-notre-dame</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-notre-dame"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-notre-dame"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-notre-dame"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/notre-dame-vr-group-letsuan-design.jpg</image:loc>
@@ -2425,6 +2650,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-offshore-wind</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-offshore-wind"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-offshore-wind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-offshore-wind"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/offshore-wind-om-learning-center-01-letsuan-design.jpg</image:loc>
@@ -2466,6 +2694,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-orsted-climate-expo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-orsted-climate-expo"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-orsted-climate-expo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-orsted-climate-expo"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/orsted-climate-expo-2024-01-letsuan-design.jpg</image:loc>
@@ -2483,6 +2714,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-orsted-energy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-orsted-energy"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-orsted-energy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-orsted-energy"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/energy-taiwan-orsted-2022-01-letsuan-design.jpg</image:loc>
@@ -2500,6 +2734,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-securities-office</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-securities-office"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-securities-office"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-securities-office"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/securities-company-office-design-02-letsuan-design.jpg</image:loc>
@@ -2545,6 +2782,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-serialization-anniversary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-serialization-anniversary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-serialization-anniversary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-serialization-anniversary"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/conan-anniv-conan-exhibit-exterior-keyhole-cube-letsuan-design.jpg</image:loc>
@@ -2606,6 +2846,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-story-telling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-story-telling"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-story-telling"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-story-telling"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/ancient-people-storytelling-exhibition-01-letsuan-design.jpg</image:loc>
@@ -2647,6 +2890,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-tccge-deck</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-tccge-deck"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-tccge-deck"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-tccge-deck"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/tccge-observation-deck-zhangbin-01-letsuan-design.jpg</image:loc>
@@ -2680,6 +2926,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-tibetan-thangka</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-tibetan-thangka"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-tibetan-thangka"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-tibetan-thangka"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/tibetan-thangka-visitor-viewing-scroll-row-white-gallery-letsuan-design.jpg</image:loc>
@@ -2713,6 +2962,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-tokyo-ghost-hospital</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-tokyo-ghost-hospital"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-tokyo-ghost-hospital"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-tokyo-ghost-hospital"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/tokyo-ghost-hospital-exhibition-08-letsuan-design.jpg</image:loc>
@@ -2774,6 +3026,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-wang-ye-donggang</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-wang-ye-donggang"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-wang-ye-donggang"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-wang-ye-donggang"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/wang-ye-worship-donggang-01-letsuan-design.jpg</image:loc>
@@ -2799,6 +3054,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-westernmost-point</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-westernmost-point"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-westernmost-point"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-westernmost-point"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/westernmost-point-friends-polaroid-photo-letsuan-design.jpg</image:loc>
@@ -2840,6 +3098,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-world-semiconductors</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-world-semiconductors"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-world-semiconductors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-world-semiconductors"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/world-of-semiconductors-01-letsuan-design.jpg</image:loc>
@@ -2861,6 +3122,9 @@
 
   <url>
     <loc>https://letsuan.com/zh-TW/project-yokai-world</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsuan.com/project-yokai-world"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://letsuan.com/zh-TW/project-yokai-world"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letsuan.com/project-yokai-world"/>
     <lastmod>2026-10-10</lastmod>
     <image:image>
       <image:loc>https://letsuan.com/images/yokai-world-exhibition-hero-letsuan-design.jpg</image:loc>
