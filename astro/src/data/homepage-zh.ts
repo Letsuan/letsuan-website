@@ -76,7 +76,7 @@ export const heroSlides = [
     personWidth: 3840,
     personHeight: 2477,
     personTiers: [800, 1200, 1920],
-    personSizes: '(min-width: 901px) 75vw, 100vw',
+    personSizes: '(min-width: 901px) 75vw, 120vh',
   },
 ];
 

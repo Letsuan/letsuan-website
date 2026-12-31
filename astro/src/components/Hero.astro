@@ -1,5 +1,6 @@
 ---
 import { slides as defaultSlides, responsiveSrcset, avifPath } from '../data/homepage';
+import { coverSizes } from '../utils/images';
 import type { Slide } from '../data/homepage';
 
 interface Props {
@@ -63,13 +64,13 @@ const beamTwinkles = [
       <div class="ltsuan-hero-layer" data-idx={i} style={`z-index:${isActive ? 2 : 1};transform:translateY(${isActive ? 0 : -100}%)`}>
         <div class="ltsuan-hero-bg-wrap">
           <picture class="ltsuan-hero-bg-picture">
-            <source type="image/avif" srcset={responsiveSrcset(slide.realImg, 'avif', slide.bgWidth)} sizes="100vw" />
+            <source type="image/avif" srcset={responsiveSrcset(slide.realImg, 'avif', slide.bgWidth)} sizes={coverSizes(slide.bgWidth, slide.bgHeight)} />
             <img
               class:list={['ltsuan-hero-bg-img', panClass]}
               alt={slide.alt}
               src={slide.realImg}
               srcset={responsiveSrcset(slide.realImg, 'jpg', slide.bgWidth)}
-              sizes="100vw"
+              sizes={coverSizes(slide.bgWidth, slide.bgHeight)}
               width={slide.bgWidth}
               height={slide.bgHeight}
               decoding="async"
@@ -516,7 +517,10 @@ const beamTwinkles = [
     }
     .ltsuan-hero-person-worker .ltsuan-hero-person-img {
       object-fit: cover !important;
-      object-position: 53% 15% !important;
+      /* 縮小到 85% 前先放寬，縮小後左右剛好貼齊螢幕邊，不會露出裁切線 */
+      width: 117.65% !important;
+      margin-left: -8.825%;
+      object-position: 50% 15% !important;
       transform: scale(0.85);
       transform-origin: center bottom;
     }
@@ -528,6 +532,11 @@ const beamTwinkles = [
     }
   }
   @media (max-width: 600px) {
+    /* 第 1、3 張：文字往下移到同一位置，避開照片中人物的頭 */
+    .ltsuan-hero-layer[data-idx='0'] .ltsuan-hero-container,
+    .ltsuan-hero-layer[data-idx='2'] .ltsuan-hero-container {
+      transform: translateY(20vh);
+    }
     .ltsuan-hero-title {
       font-size: calc(clamp(30px, 10vw, 44px) * var(--ltsuan-title-scale, 1));
     }

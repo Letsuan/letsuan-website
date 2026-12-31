@@ -7,13 +7,13 @@ import PortfolioPreview from '../../components/PortfolioPreview.astro';
 import StatsCountUp from '../../components/StatsCountUp.astro';
 import { organizationJsonLdZh } from '../../data/organization';
 import { heroSlides, services, featuredProjects } from '../../data/homepage-zh';
-import { responsiveSrcset, avifPath } from '../../utils/images';
+import { responsiveSrcset, avifPath, coverSizes } from '../../utils/images';
 
 const heroSlide0 = heroSlides[0];
 const preloadImage = {
   href: avifPath(heroSlide0.realImg),
   imagesrcset: responsiveSrcset(heroSlide0.realImg, 'avif', heroSlide0.bgWidth),
-  imagesizes: '100vw',
+  imagesizes: coverSizes(heroSlide0.bgWidth, heroSlide0.bgHeight),
   type: 'image/avif',
 };
 
