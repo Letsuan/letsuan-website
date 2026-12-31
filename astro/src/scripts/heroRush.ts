@@ -8,8 +8,12 @@ const FADE = 1.1; // 淡出秒數
 const DELAY = 320; // 投影片開始滑入前的等待（毫秒），與輪播切換一致
 // 預先做好的拖影長度（相對畫面高度），播放時在相鄰兩級之間混合
 const BLUR_STEPS = [0, 0.03, 0.08, 0.18, 0.45];
+// 直式畫面（手機）只看得到照片一小條，正中間又很暗，
+// 所以下衝時改取右側明亮展櫃（照片寬度的 80% 處），減速時再橫移回原本構圖
+const BRIGHT_X = 0.8;
 
-type Frames = { key: string; levels: HTMLCanvasElement[] };
+// levels 的寬度可能比畫面寬；fromX／toX 是取景的起點和終點
+type Frames = { key: string; width: number; fromX: number; toX: number; levels: HTMLCanvasElement[] };
 const cache = new WeakMap<HTMLCanvasElement, Frames>();
 const running = new WeakMap<HTMLCanvasElement, number>();
 
@@ -21,10 +25,10 @@ function blank(w: number, h: number) {
 }
 
 // 上下循環地畫一張圖：超出底部的部分從頂端接回來
-function drawWrapped(ctx: CanvasRenderingContext2D, src: CanvasImageSource, offset: number, h: number) {
+function drawWrapped(ctx: CanvasRenderingContext2D, src: CanvasImageSource, offset: number, h: number, x = 0) {
   const y = ((offset % h) + h) % h;
-  ctx.drawImage(src, 0, y);
-  ctx.drawImage(src, 0, y - h);
+  ctx.drawImage(src, -x, y);
+  ctx.drawImage(src, -x, y - h);
 }
 
 // 垂直拖影：反覆與位移後的自己各半混合，幾次就能得到很長的均勻拖影
@@ -60,16 +64,20 @@ function prepare(canvas: HTMLCanvasElement, img: HTMLImageElement): Frames | nul
   const scale = Math.max(w / img.naturalWidth, h / img.naturalHeight);
   const dw = img.naturalWidth * scale;
   const dh = img.naturalHeight * scale;
-  const sharp = blank(w, h);
-  sharp.getContext('2d')!.drawImage(img, (w - dw) * px, (h - dh) * py, dw, dh);
+  const portrait = h > w;
+  const stripW = portrait ? Math.round(dw) : w;
+  const toX = portrait ? (dw - w) * px : 0;
+  const fromX = portrait ? Math.max(0, Math.min(dw * BRIGHT_X - w / 2, stripW - w)) : 0;
+  const sharp = blank(stripW, h);
+  sharp.getContext('2d')!.drawImage(img, portrait ? 0 : (w - dw) * px, (h - dh) * py, dw, dh);
 
-  const frames = { key, levels: BLUR_STEPS.map((step) => smear(sharp, step * h)) };
+  const frames = { key, width: w, fromX, toX, levels: BLUR_STEPS.map((step) => smear(sharp, step * h)) };
   cache.set(canvas, frames);
   return frames;
 }
 
-function draw(canvas: HTMLCanvasElement, { levels }: Frames, t: number) {
-  const { width: w, height: h } = levels[0];
+function draw(canvas: HTMLCanvasElement, { levels, width: w, fromX, toX }: Frames, t: number) {
+  const h = levels[0].height;
   if (canvas.width !== w || canvas.height !== h) {
     canvas.width = w;
     canvas.height = h;
@@ -85,10 +93,13 @@ function draw(canvas: HTMLCanvasElement, { levels }: Frames, t: number) {
   while (i < BLUR_STEPS.length - 2 && blur > BLUR_STEPS[i + 1]) i++;
   const mix = (blur - BLUR_STEPS[i]) / (BLUR_STEPS[i + 1] - BLUR_STEPS[i]);
 
+  const q = Math.max(0, Math.min((p - 0.4) / 0.6, 1));
+  const x = fromX + (toX - fromX) * q * q * (3 - 2 * q);
+
   ctx.globalAlpha = 1;
-  drawWrapped(ctx, levels[i], offset, h);
+  drawWrapped(ctx, levels[i], offset, h, x);
   ctx.globalAlpha = Math.max(0, Math.min(mix, 1));
-  drawWrapped(ctx, levels[i + 1], offset, h);
+  drawWrapped(ctx, levels[i + 1], offset, h, x);
 }
 
 /** 先把照片載入、做好拖影，切到這張時才不會卡頓 */
