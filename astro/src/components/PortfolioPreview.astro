@@ -98,6 +98,16 @@ const imgSizes = twoThree
     object-fit: cover;
     display: block;
   }
+  /* 滑鼠移上去（或用鍵盤選到）時照片微微放大；觸控裝置與「減少動態效果」不套用 */
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .ltsuan-portfolio-image {
+      transition: transform 0.6s ease;
+    }
+    .ltsuan-portfolio-card:hover .ltsuan-portfolio-image,
+    .ltsuan-portfolio-card:focus-visible .ltsuan-portfolio-image {
+      transform: scale(1.06);
+    }
+  }
   .ltsuan-portfolio-meta {
     font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
     font-size: 12px;

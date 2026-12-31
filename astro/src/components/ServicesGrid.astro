@@ -49,6 +49,25 @@ const imgSizes = twoThree
   </div>
 </section>
 
+<script>
+  import { animate, inView } from 'motion';
+
+  // 服務卡片捲到畫面內時一張接一張浮現。
+  // 由 JavaScript 才把卡片藏起來，所以沒有 JavaScript 或「減少動態效果」時照常顯示。
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let queued = 0; // 同一時間進入畫面的卡片數，用來錯開出場時間
+    document.querySelectorAll<HTMLElement>('.ltsuan-service-card').forEach((card) => {
+      card.style.opacity = '0';
+      inView(card, () => {
+        const delay = queued * 0.15;
+        queued += 1;
+        setTimeout(() => (queued = 0), 80);
+        animate(card, { opacity: [0, 1], y: [32, 0] }, { duration: 0.6, delay, ease: 'easeOut' });
+      }, { amount: 0.2 });
+    });
+  }
+</script>
+
 <style>
   #services {
     background: #1c1c1c;

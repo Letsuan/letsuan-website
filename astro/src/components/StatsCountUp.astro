@@ -1,0 +1,99 @@
+---
+// 首頁實績大數字：捲到畫面內時從 0 往上跳到目標值。
+// HTML 直接輸出最終數字，所以沒有 JavaScript 或搜尋引擎看到的也是正確值。
+interface Props {
+  items: { value: number; suffix: string; label: string }[];
+}
+const { items } = Astro.props;
+// Oswald 沒有等寬數字，所以每個數字放進一樣寬的格子
+const chars = (n: number) => [...n.toLocaleString('en-US')];
+---
+
+<dl class="ltsuan-stats">
+  {items.map((item) => (
+    <div class="ltsuan-stat">
+      <dt class="ltsuan-stat-label">{item.label}</dt>
+      <dd class="ltsuan-stat-value">
+        <span class="ltsuan-stat-sr">{item.value.toLocaleString('en-US')}{item.suffix}</span>
+        <span aria-hidden="true">
+          <span class="ltsuan-stat-num">
+            {/* 隱形的最終數字負責預留寬度，跳動中的數字疊在上面靠右對齊 */}
+            <span class="ltsuan-stat-ghost">{chars(item.value).map((c) => <span class={/\d/.test(c) ? 'd' : undefined}>{c}</span>)}</span>
+            <span data-countup={item.value}>{chars(item.value).map((c) => <span class={/\d/.test(c) ? 'd' : undefined}>{c}</span>)}</span>
+          </span>{item.suffix}
+        </span>
+      </dd>
+    </div>
+  ))}
+</dl>
+
+<script>
+  import { animate, inView } from 'motion';
+
+  // 使用者在系統設定「減少動態效果」時，直接顯示最終數字
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll<HTMLElement>('[data-countup]').forEach((el) => {
+      const target = Number(el.dataset.countup);
+      const show = (n: number) => {
+        el.innerHTML = Math.round(n).toLocaleString('en-US').replace(/\d/g, '<span class="d">$&</span>');
+      };
+      show(0);
+      // 不回傳清除函式，所以每個數字只跑一次
+      inView(el, () => {
+        animate(0, target, { duration: 1.8, ease: 'easeOut', onUpdate: show });
+      }, { amount: 1 });
+    });
+  }
+</script>
+
+<style>
+  .ltsuan-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 72px;
+    margin: 48px 0 0;
+  }
+  .ltsuan-stat {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 6px;
+  }
+  .ltsuan-stat-value {
+    margin: 0;
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
+    font-weight: 300;
+    font-size: clamp(44px, 6vw, 76px);
+    line-height: 1.1;
+    color: #f0e9de;
+  }
+  .ltsuan-stat-label {
+    font-family: 'Oswald Variable', 'Oswald Fallback', 'Noto Sans TC Variable', 'Noto Sans TC Fallback', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--ltsuan-accent);
+  }
+  .ltsuan-stat-num {
+    display: inline-grid;
+    justify-items: end;
+    white-space: nowrap;
+  }
+  .ltsuan-stat-num > span {
+    grid-area: 1 / 1;
+  }
+  .ltsuan-stat-ghost {
+    visibility: hidden;
+  }
+  .ltsuan-stat-num :global(.d) {
+    display: inline-block;
+    width: 1ch;
+    text-align: center;
+  }
+  .ltsuan-stat-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

@@ -46,18 +46,6 @@ const beamTwinkles = [
   { style: 'left:97%;width:9.8px;--beam-duration:4.7s;--beam-delay:2.2s' },
 ];
 
-const speedStreakColors = ['#ffffff', '#bfe4ff', '#7ec8e3', '#ffd98a'];
-const speedStreaks = Array.from({ length: 14 }, () => {
-  const width = (Math.random() * 3.2 + 0.3).toFixed(2);
-  const left = (Math.random() * 100).toFixed(1);
-  const color = speedStreakColors[Math.floor(Math.random() * speedStreakColors.length)];
-  const duration = (Math.random() * 1.1 + 0.9).toFixed(2);
-  const delay = (Math.random() * 2.6).toFixed(2);
-  const brightness = (Math.random() * 0.9 + 0.5).toFixed(2);
-  return {
-    style: `left:${left}%;width:${width}px;--streak-color:${color};--streak-brightness:${brightness};--streak-duration:${duration}s;--streak-delay:${delay}s`,
-  };
-});
 ---
 
 <section id="hero" tabindex="-1" data-auto-ms={autoAdvanceMs} data-counter-prefix={labels.counterPrefix} data-auto-on={labels.on} data-auto-off={labels.off}>
@@ -89,36 +77,13 @@ const speedStreaks = Array.from({ length: 14 }, () => {
               fetchpriority={i === 0 ? 'high' : 'low'}
             />
           </picture>
-          {slide.introImg && (
-            <picture class="ltsuan-hero-bg-picture ltsuan-hero-intro-bg">
-              <source type="image/avif" srcset={responsiveSrcset(slide.introImg, 'avif', slide.introBgWidth || slide.bgWidth)} sizes="100vw" />
-              <img
-                class="ltsuan-hero-bg-img ltsuan-hero-intro-img"
-                alt={slide.introAlt || ''}
-                src={slide.introImg}
-                srcset={responsiveSrcset(slide.introImg, 'jpg', slide.introBgWidth || slide.bgWidth)}
-                sizes="100vw"
-                width={slide.introBgWidth || slide.bgWidth}
-                height={slide.introBgHeight || slide.bgHeight}
-                decoding="async"
-                loading={i === 0 ? 'eager' : 'lazy'}
-                fetchpriority={i === 0 ? 'high' : 'low'}
-              />
-            </picture>
-          )}
+          {slide.introImg && <canvas class="ltsuan-hero-rush ltsuan-hero3-rush" aria-hidden="true"></canvas>}
           {i === 1 && (
             <>
               {beamTwinkles.map((beam) => (
                 <div class="ltsuan-beam-twinkle" style={beam.style}></div>
               ))}
             </>
-          )}
-          {i === 2 && (
-            <div class="ltsuan-hero-intro-streaks">
-              {speedStreaks.map((streak) => (
-                <div class="ltsuan-speed-streak" style={streak.style}></div>
-              ))}
-            </div>
           )}
         </div>
 
@@ -888,6 +853,17 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     backface-visibility: hidden;
     animation: ltsuanHero3BaseReveal 6s linear 3s 1 both;
   }
+  .ltsuan-hero-rush {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .ltsuan-hero3-rush {
+    animation: ltsuanHero3BaseReveal 6s linear 3s 1 both;
+  }
   .ltsuan-hero1-reveal {
     will-change: transform;
     backface-visibility: hidden;
@@ -951,43 +927,6 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     pointer-events: none;
     animation: ltsuanIntroFadeOut 1.3s ease-in-out 3s forwards;
   }
-  .ltsuan-hero-intro-streaks {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    pointer-events: none;
-    animation: ltsuanIntroFadeOut 1.3s ease-in-out 3s forwards;
-  }
-  .ltsuan-speed-streak {
-    position: absolute;
-    top: -25%;
-    height: 150%;
-    pointer-events: none;
-    mix-blend-mode: screen;
-    filter: brightness(var(--streak-brightness));
-    background: linear-gradient(180deg, transparent 0%, transparent 55%, var(--streak-color) 100%);
-    animation-name: ltsuanStreakRun;
-    animation-duration: var(--streak-duration);
-    animation-delay: var(--streak-delay);
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
-  }
-  @keyframes ltsuanStreakRun {
-    0% {
-      transform: translateY(-100%);
-      opacity: 0;
-    }
-    10% {
-      opacity: 1;
-    }
-    90% {
-      opacity: 1;
-    }
-    100% {
-      transform: translateY(100%);
-      opacity: 0;
-    }
-  }
   .ltsuan-hero-intro-img {
     animation: ltsuanIntroSlideDownShake 3s cubic-bezier(0.22, 1, 0.36, 1) 1 both;
   }
@@ -1004,17 +943,15 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     animation-fill-mode: forwards, none;
   }
   .ltsuan-hero3-person-flyin {
-    animation: ltsuanHero3TextFlyIn 1s cubic-bezier(0.22, 1, 0.36, 1) 0.5s 1 both;
+    animation: ltsuanHero3TextFlyIn 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1.6s 1 both;
   }
 
   @media (prefers-reduced-motion: reduce) {
     /* Decorative loops and light sweeps: hide them rather than freeze mid-frame */
     .ltsuan-beam,
     .ltsuan-beam-twinkle,
-    .ltsuan-speed-streak,
     .ltsuan-dot-ping,
-    .ltsuan-hero-intro-bg,
-    .ltsuan-hero-intro-streaks {
+    .ltsuan-hero-intro-bg {
       display: none;
     }
     /* Entrance and camera-move animations: drop the motion, keep the end state */
@@ -1024,6 +961,7 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     }
     .ltsuan-hero-intro-img,
     .ltsuan-hero3-reveal,
+    .ltsuan-hero3-rush,
     .ltsuan-hero1-reveal,
     .ltsuan-hero3-text-flyin,
     .ltsuan-hero3-person-flyin {
@@ -1034,6 +972,8 @@ const speedStreaks = Array.from({ length: 14 }, () => {
 </style>
 
 <script>
+  import { startRush, warmUpRush } from '../scripts/heroRush';
+
   const hero = document.getElementById('hero')!;
   const layers = Array.from(hero.querySelectorAll<HTMLElement>('.ltsuan-hero-layer'));
   const dots = Array.from(hero.querySelectorAll<HTMLButtonElement>('.ltsuan-dot-btn'));
@@ -1098,7 +1038,10 @@ const speedStreaks = Array.from({ length: 14 }, () => {
 
   window.addEventListener('load', () => {
     const schedule = 'requestIdleCallback' in window ? window.requestIdleCallback : (cb: () => void) => setTimeout(cb, 1000);
-    schedule(() => layers.forEach(loadPersonImages));
+    schedule(() => {
+      layers.forEach(loadPersonImages);
+      layers.forEach(warmUpRush);
+    });
   });
 
   function changeSlide(idx: number) {
@@ -1114,10 +1057,8 @@ const speedStreaks = Array.from({ length: 14 }, () => {
     const enteringBgWrap = entering.querySelector<HTMLElement>('.ltsuan-hero-bg-wrap');
     if (enteringBgWrap) enteringBgWrap.style.transform = '';
     restartAnimation(entering.querySelector('.ltsuan-hero-person-img'));
-    restartAnimation(entering.querySelector('.ltsuan-hero-intro-bg'));
-    restartAnimation(entering.querySelector('.ltsuan-hero-intro-img'));
-    restartAnimation(entering.querySelector('.ltsuan-hero-intro-streaks'));
-    entering.querySelectorAll<HTMLElement>('.ltsuan-speed-streak').forEach(restartAnimation);
+    restartAnimation(entering.querySelector('.ltsuan-hero-rush'));
+    startRush(entering);
 
     transitioning = true;
     setRevealed(layers[active], false);
